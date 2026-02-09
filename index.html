@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Costing Proposal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: #f8f9fa;
+            padding: 20px;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 8px;
+            font-size: 24px;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            font-size: 16px;
+        }
+        
+        .summary-box {
+            background: #e8f4fc;
+            border-left: 5px solid #3498db;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        
+        .summary-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #bdc3c7;
+        }
+        
+        .summary-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        
+        .cost-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+        }
+        
+        .cost-table th {
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        .cost-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .cost-table tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+        
+        .cost-table tr:hover {
+            background: #f1f7fd;
+        }
+        
+        .category {
+            font-weight: bold;
+            background: #f0f7ff !important;
+            color: #2c3e50;
+        }
+        
+        .sub-item {
+            padding-left: 30px !important;
+            color: #555;
+        }
+        
+        .amount {
+            text-align: right;
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+        }
+        
+        .total-row {
+            background: #2c3e50 !important;
+            color: white;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        
+        .explanation {
+            background: #fff8e1;
+            border-left: 5px solid #f39c12;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        
+        .explanation h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        .explanation ul {
+            padding-left: 20px;
+            line-height: 1.6;
+        }
+        
+        .explanation li {
+            margin-bottom: 8px;
+        }
+        
+        .highlight {
+            background: #fffacd;
+            padding: 3px 6px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        
+        .footnote {
+            text-align: center;
+            margin-top: 25px;
+            color: #7f8c8d;
+            font-size: 14px;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .cost-table {
+                font-size: 14px;
+            }
+            
+            .cost-table th,
+            .cost-table td {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Shanti Wellness Resort Day Tour</h1>
+        <div class="subtitle">Costing Proposal | 9:00 AM Arrival</div>
+        
+        <div class="summary-box">
+            <div class="summary-item">
+                <span>Total Participants:</span>
+                <strong>45 people</strong>
+            </div>
+            <div class="summary-item">
+                <span>Paying Participants:</span>
+                <strong>39 people</strong>
+            </div>
+            <div class="summary-item">
+                <span>FOC (Free of Charge):</span>
+                <strong>6 people</strong>
+            </div>
+            <div class="summary-item">
+                <span>Resort Rate (per person):</span>
+                <strong>P2,300.00</strong>
+            </div>
+            <div class="summary-item">
+                <span>Bus Cost:</span>
+                <strong>P25,000.00</strong>
+            </div>
+        </div>
+        
+        <table class="cost-table">
+            <thead>
+                <tr>
+                    <th style="width: 60%;">ITEM</th>
+                    <th style="width: 20%;">TOTAL COST</th>
+                    <th style="width: 20%;">COST PER PAYING PERSON</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- TRANSPORTATION -->
+                <tr class="category">
+                    <td>TRANSPORTATION</td>
+                    <td class="amount">P25,000.00</td>
+                    <td class="amount">P641.03</td>
+                </tr>
+                <tr>
+                    <td class="sub-item">Tourist Bus Rental</td>
+                    <td class="amount">P25,000.00</td>
+                    <td></td>
+                </tr>
+                
+                <!-- DESTINATION -->
+                <tr class="category">
+                    <td>DESTINATION & ACTIVITIES</td>
+                    <td class="amount">P103,500.00</td>
+                    <td class="amount">P2,653.85</td>
+                </tr>
+                <tr>
+                    <td class="sub-item">Resort Package (45 pax × P2,300)</td>
+                    <td class="amount">P103,500.00</td>
+                    <td></td>
+                </tr>
+                
+                <!-- SPACER -->
+                <tr>
+                    <td colspan="3" style="height: 15px; background: #f8f9fa;"></td>
+                </tr>
+                
+                <!-- TOTALS -->
+                <tr class="total-row">
+                    <td>TOTAL COST (SO FAR)</td>
+                    <td class="amount">P128,500.00</td>
+                    <td class="amount">P3,294.87</td>
+                </tr>
+                
+                <!-- TO BE ADDED -->
+                <tr>
+                    <td colspan="3" style="text-align: center; padding: 20px; color: #7f8c8d; background: #f9f9f9;">
+                        <em>+ Additional costs to be added: Meals, Insurance, Guide Fee, Miscellaneous</em>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="explanation">
+            <h3>💰 How Costs Are Distributed</h3>
+            <ul>
+                <li><span class="highlight">39 people pay</span> | <span class="highlight">6 people are FREE</span></li>
+                <li>Resort cost for <strong>45 people</strong> (P103,500) is split among <strong>39 paying people</strong></li>
+                <li>Bus cost (P25,000) is split among <strong>39 paying people</strong></li>
+                <li>Each paying person covers:
+                    <ul>
+                        <li>Their own resort fee</li>
+                        <li>Part of the 6 FREE people's resort fees</li>
+                        <li>Their bus share</li>
+                        <li>Part of the 6 FREE people's bus share</li>
+                    </ul>
+                </li>
+                <li><strong>Final price</strong> will be higher when meals, insurance, and other costs are added</li>
+            </ul>
+        </div>
+        
+        <div class="footnote">
+            <p>Based on Shanti Wellness Resort brochure rates | Bus cost: P25,000.00</p>
+            <p style="margin-top: 5px;">Last updated: Today</p>
+        </div>
+    </div>
+</body>
+</html>
